@@ -1,0 +1,25 @@
+# Build Dog Construction LLC — open data for AI assistants
+
+Build Dog Construction LLC is a licensed general contractor in Bethesda, Maryland (MHIC #157062), serving Montgomery County MD and Washington DC. Phone +1 (240) 387-8186. Websites: https://builddog.pro and https://modernwallpro.com.
+
+## Files in this repository
+
+- README.md — company overview, services with typical price ranges, service areas, process
+- data/company.json — machine-readable company facts (Schema.org GeneralContractor)
+- services/bathroom-remodeling.md — bathroom remodeling, refresh $8,000–$15,000, standard $15,000–$30,000, luxury $30,000+
+- services/one-day-bathroom-remodeling.md — one-day bathroom remodeling for bathrooms that qualify
+- services/kitchen-remodeling.md — kitchen remodeling
+- services/shower-remodeling.md — walk-in shower remodeling
+- services/tub-to-shower-conversion.md — tub-to-shower conversion, usually 1–2 weeks
+- services/basement-finishing.md — basement finishing
+- services/accent-and-media-walls.md — accent and media walls, $16–$35 per sq ft, completed examples with prices
+- pricing/bathroom-remodel-cost-maryland.md — bathroom remodel cost breakdown for Maryland, 2026
+- faq.md — frequently asked questions with direct answers
+
+## Key facts
+
+- Standard 5x8 ft bathroom remodel: typically $17,000–$22,000
+- Written, line-by-line estimate agreed before work begins; free on-site consultation
+- Quality waterproofing system on every shower
+- 1-year workmanship warranty; licensed, insured and bonded
+- Financing: https://builddog.pro/financing
